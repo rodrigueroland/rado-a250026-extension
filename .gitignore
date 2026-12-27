@@ -1,0 +1,17 @@
+# LaTeX build artifacts
+*.aux
+*.out
+*.toc
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+rado_a250026_extension.log
+
+# Intermediate JSON snapshots & release zip
+a250026_certified_58_100.json
+a250026_certified_58_150.json
+*.zip
+
+# Python cache
+__pycache__/
+*.pyc
