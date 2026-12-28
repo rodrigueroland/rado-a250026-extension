@@ -3,7 +3,7 @@
 **2-Color Nonlinear Rado Numbers $R_2(x_1^2 + x_2^2 + \dots + x_n^2 = z^2)$ — Version 3.0.0**
 
 - **Author**: Rodrigue Roland (Haute École de la Province de Liège, Belgium — ORCID [`0009-0007-1319-7083`](https://orcid.org/0009-0007-1319-7083))
-- **Zenodo Concept DOI (always latest)**: [`10.5281/zenodo.25699750`](https://doi.org/10.5281/zenodo.25699750) (v2.0.0: [`10.5281/zenodo.25705453`](https://doi.org/10.5281/zenodo.25705453); v1.0.0: [`10.5281/zenodo.25699751`](https://doi.org/10.5281/zenodo.25699751))
+- **Zenodo v3.0.0 DOI**: [`10.5281/zenodo.25716510`](https://doi.org/10.5281/zenodo.25716510) (Concept DOI: [`10.5281/zenodo.25699750`](https://doi.org/10.5281/zenodo.25699750); v2.0.0: [`10.5281/zenodo.25705453`](https://doi.org/10.5281/zenodo.25705453); v1.0.0: [`10.5281/zenodo.25699751`](https://doi.org/10.5281/zenodo.25699751))
 - **Preprint PDF (v3.0.0)**: [`rado_a250026_extension_v3.pdf`](rado_a250026_extension_v3.pdf)
 - **Extended OEIS b-file (`n = 1..1000`)**: [`b250026_extended_1000.txt`](b250026_extended_1000.txt)
 
